@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bitwig-preset-forge"
+version = "0.1.0"
+description = "Zero-GUI, pure-stdlib Bitwig Studio 6 .bwpreset binary compiler for VST3 plugins and GM Drum Machine kits."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "calebhat"},
+]
+keywords = ["bitwig", "bwpreset", "vst3", "vstpreset", "drum-machine", "audio", "daw"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+bw-build-vst3 = "bitwig_preset_forge.vst3_preset:main"
+bw-build-kit = "bitwig_preset_forge.drum_kit:main"
+bw-inspect-preset = "bitwig_preset_forge.inspect:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
