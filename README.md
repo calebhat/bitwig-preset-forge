@@ -195,6 +195,10 @@ print(report["device"]["drum_pads"])
 
 ---
 
+## Disclaimer
+
+This is an independent clean-room interoperability project and is not affiliated with, sponsored by, or endorsed by Bitwig GmbH or Steinberg Media Technologies GmbH. VST3 is a registered trademark of Steinberg Media Technologies GmbH; all other product names and trademarks are the property of their respective owners.
+
 ## License
 
 MIT License — see [LICENSE](LICENSE).
